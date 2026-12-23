@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Riwayat Transaksi - MySaku</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+    <div id="wadah-utama">
+        <header id="kepala-web">
+            <div class="isi-kepala">
+                <div class="judul-kepala">
+                    <h1>MySaku</h1>
+                    <p class="ket-saldo">Halaman Riwayat Transaksi Lengkap</p>
+                </div>
+                <nav class="menu-nav">
+                    <a href="index.html">Beranda</a>
+                    <a href="index.html#bagian-form">Catat Transaksi</a>
+                    <a href="riwayat.html">Riwayat Transaksi</a>
+                </nav>
+            </div>
+        </header>
+
+        <section id="bagian-tabel" class="kotak-panel">
+            <h2>Riwayat Transaksi</h2>
+            <p class="teks-bantu">
+                <a href="index.html" class="tautan-kembali">← Kembali ke Beranda</a>
+            </p>
+            <div class="wadah-filter-riwayat">
+                <label for="filter-jenis">Filter Jenis:</label>
+                <select id="filter-jenis" onchange="perbaruiTampilan()">
+                    <option value="semua">Semua Jenis</option>
+                    <option value="masuk">Pemasukan</option>
+                    <option value="keluar">Pengeluaran</option>
+                </select>
+
+                <label for="filter-kategori">Filter Kategori:</label>
+                <select id="filter-kategori" onchange="perbaruiTampilan()">
+                    <option value="semua">Semua Kategori</option>
+                    <option value="Makanan">Makanan & Minuman</option>
+                    <option value="Transportasi">Transportasi</option>
+                    <option value="Kuliah">Kebutuhan Kuliah</option>
+                    <option value="Uang Saku">Uang Saku / Gaji</option>
+                    <option value="Lainnya">Lainnya</option>
+                </select>
+            </div>
+            <table class="tabel-data">
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Tanggal</th>
+                        <th>Jenis</th>
+                        <th>Kategori</th>
+                        <th>Keterangan</th>
+                        <th>Nominal</th>
+                        <th class="kolom-aksi">Aksi</th>
+                    </tr>
+                </thead>
+                <tbody id="isi-tabel">
+                    <tr>
+                        <td colspan="7" class="tengah">Belum ada data transaksi.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <footer id="kaki-web">
+            <p>Projek Akhir Pemrograman Web Dasar - Bagas Saputra [227] </p>
+        </footer>
+    </div>
+
+    <script type="text/javascript" src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,381 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    color: #1f2937;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+#wadah-utama {
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+#kepala-web {
+    background-color: #ffffff;
+    color: #000000;
+    border: 1px solid #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 16px;
+}
+
+.isi-kepala {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+#kepala-web h1 {
+    margin: 0 0 6px 0;
+}
+
+#kepala-web p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.menu-nav a:link,
+.menu-nav a:visited {
+    color: #000000;
+    background-color: #34d399;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    margin-right: 6px;
+    display: inline-block;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.menu-nav a:hover,
+.menu-nav a:active {
+    background-color: #10b981;
+    color: #000000;
+}
+
+.baris-dua-kolom {
+    display: flex;
+    gap: 16px;
+    align-items: stretch;
+    margin-bottom: 16px;
+}
+
+.kolom-kiri {
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+}
+
+.kolom-kanan {
+    width: 55%;
+    display: flex;
+    flex-direction: column;
+}
+
+.kotak-panel,
+.kartu-saldo-gelap {
+    background-color: #0b1412;
+    color: #cbd5e1;
+    border: 1px solid #1f3530;
+    border-radius: 12px;
+    padding: 20px;
+    height: 100%;
+    overflow-x: auto;
+}
+
+.kartu-saldo-gelap {
+    color: #ffffff;
+}
+
+.wadah-filter-riwayat {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 10px 0;
+}
+
+.wadah-filter-riwayat label {
+    font-size: 13px;
+    color: #cbd5e1;
+}
+
+.wadah-filter-riwayat select {
+    max-width: 220px;
+    margin-top: 0;
+}
+
+.tabel-data {
+    width: 100%;
+    min-width: 520px;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.tabel-data th,
+.tabel-data td {
+    border: 1px solid #1f3530;
+    padding: 10px;
+    text-align: left;
+    font-size: 14px;
+    color: #e2e8f0;
+}
+
+.tabel-data th {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+.tabel-data tr:hover td {
+    background-color: #13221f;
+    color: #ffffff;
+}
+
+.kolom-aksi {
+    text-align: center;
+}
+
+
+.tengah {
+    text-align: center;
+}
+
+.tautan-kembali {
+    color: #34d399;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.tautan-kembali:hover {
+    text-decoration: underline;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="date"],
+select {
+    width: 100%;
+    max-width: 360px;
+    padding: 8px 10px;
+    border: 1px solid #94a3b8;
+    border-radius: 4px;
+    margin-top: 4px;
+    background-color: #ffffff;
+    color: #111827;
+}
+
+.teks-bantu {
+    display: block;
+    margin-top: 4px;
+    font-size: 12px;
+    color: #94a3b8;
+}
+
+.tombol-utama,
+.tombol-hapus,
+.tombol-netral {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 6px;
+    margin-bottom: 6px;
+    font-size: 13px;
+}
+
+.tombol-utama {
+    background-color: #15803d;
+    color: #ffffff;
+}
+    
+.tombol-utama:hover {
+    background-color: #166534;
+}
+
+.tombol-hapus {
+    background-color: #b91c1c;
+    color: #ffffff;
+}
+
+.tombol-hapus:hover {
+    background-color: #991b1b;
+}
+
+.tombol-hapus-kecil {
+    background-color: #b91c1c;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 5px 10px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.tombol-hapus-kecil:hover {
+    background-color: #991b1b;
+}
+
+.tombol-netral {
+    background-color: #64748b;
+    color: #ffffff;
+}
+
+.tombol-netral:hover {
+    background-color: #475569;
+}
+
+.baris-grafik {
+    margin-bottom: 14px;
+}
+
+.label-grafik {
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #e2e8f0;
+}
+
+.jalur-batang {
+    width: 100%;
+    height: 24px;
+    background-color: #162421;
+    border: 1px solid #1f3530;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.batang-masuk {
+    height: 100%;
+    background-color: #34d399;
+}
+
+.batang-keluar {
+    height: 100%;
+    background-color: #dc2626;
+}
+
+#kaki-web {
+    text-align: center;
+    font-size: 12px;
+    color: #475569;
+    margin-top: 10px;
+}
+
+.kartu-saldo-gelap {
+    background-color: #0b1412;
+    color: #ffffff;
+    border: 1px solid #1f3530;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.baris-atas-saldo {
+    margin-bottom: 10px;
+}
+
+.label-kecil {
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: #cbd5e1;
+    margin-right: 10px;
+}
+
+.badge-rasio {
+    background-color: #102a24;
+    color: #34d399;
+    border: 1px solid #1f5144;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+}
+
+.nominal-besar {
+    font-size: 30px;
+    font-weight: bold;
+    margin: 6px 0;
+    color: #ffffff;
+}
+
+.ket-saldo {
+    font-size: 12px;
+    color: #94a3b8;
+    margin: 0 0 16px 0;
+}
+
+.kotak-sub-saldo {
+    border-top: 1px solid #1e293b;
+    padding-top: 14px;
+}
+
+.sub-item {
+    background-color: #111c1a;
+    border: 1px solid #1e293b;
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 10px;
+}
+
+.label-sub {
+    font-size: 12px;
+    color: #94a3b8;
+    display: block;
+}
+
+.nilai-masuk {
+    font-size: 16px;
+    font-weight: bold;
+    color: #34d399;
+    margin: 4px 0 0 0;
+}
+
+.nilai-keluar {
+    font-size: 16px;
+    font-weight: bold;
+    color: #f43f5e;
+    margin: 4px 0 0 0;
+}
+
+@media (max-width: 820px) {
+    .baris-dua-kolom {
+        display: block;
+    }
+
+    .kolom-kiri,
+    .kolom-kanan {
+        width: 100%;
+        margin-bottom: 16px;
+    }
+}
+
+@media (max-width: 600px) {
+    .tabel-data {
+        min-width: 440px;
+        font-size: 13px;
+    }
+}
+
+.saldo-minus {
+    color: #f43f5e;
+}
+
+.notifikasi-minus {
+    display: none;
+    margin: 6px 0 10px 0;
+    padding: 6px 10px;
+    border-radius: 6px;
+    background-color: #2a1016;
+    border: 1px solid #be123c;
+    color: #fda4af;
+    font-size: 12px;
+}
+
+.notifikasi-minus-aktif {
+    display: block;
+}

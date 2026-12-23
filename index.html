@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>MySaku - Catatan Keuangan</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+    <div id="wadah-utama">
+        <header id="kepala-web">
+            <div class="isi-kepala">
+                <div class="judul-kepala">
+                    <h1>MySaku</h1>
+                    <p class="ket-saldo">Catatan Pemasukan, Pengeluaran, Saldo & Grafik Batang Dasar</p>
+                </div>
+                <nav class="menu-nav">
+                    <a href="index.html">Beranda</a>
+                    <a href="index.html#bagian-form">Catat Transaksi</a>
+                    <a href="riwayat.html">Riwayat Transaksi</a>
+                </nav>
+            </div>
+        </header>
+
+        <div class="baris-dua-kolom">
+            <div class="kolom-kiri">
+                <div class="kartu-saldo-gelap">
+                    <div class="baris-atas-saldo">
+                        <span class="label-kecil">TOTAL SALDO BERSIH</span>
+                        <span id="badge-rasio" class="badge-rasio">Rasio Tabungan: 0%</span>
+                    </div>
+
+                    <p id="tampil-saldo" class="nominal-besar">Rp 0</p>
+                    <p id="notifikasi-saldo-minus" class="notifikasi-minus"></p>
+                    <p class="ket-saldo">Kalkulasi otomatis selisih arus kas masuk & keluar</p>
+
+                    <div class="kotak-sub-saldo">
+                        <div class="sub-item">
+                            <span class="label-sub">Pemasukan</span>
+                            <p id="tampil-masuk" class="nilai-masuk">Rp 0</p>
+                        </div>
+                        <div class="sub-item">
+                            <span class="label-sub">Pengeluaran</span>
+                            <p id="tampil-keluar" class="nilai-keluar">Rp 0</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="kolom-kanan">
+                <section id="bagian-grafik" class="kotak-panel">
+                    <h2>Grafik Batang Perbandingan</h2>
+                    <p class="teks-bantu">Presentase perbandingan arus kas masuk & keluar</p>
+                    <div id="wadah-grafik">
+                        <p class="tengah">Belum ada data untuk ditampilkan pada grafik.</p>
+                    </div>
+                </section>
+            </div>
+        </div>
+
+        <div class="baris-dua-kolom">
+            <div class="kolom-kiri">
+                <section id="bagian-form" class="kotak-panel">
+                    <h2>Form Catat Transaksi</h2>
+                    <form name="formTransaksi" onsubmit="tambahTransaksi(); return false;">
+                        <p>
+                            <label for="jenis">Jenis Transaksi:</label><br>
+                            <select id="jenis" name="jenis" onchange="infoJenis()">
+                                <option value="masuk">Pemasukan</option>
+                                <option value="keluar">Pengeluaran</option>
+                            </select>
+                            <span id="info-jenis" class="teks-bantu">Pilih jenis arus kas.</span>
+                        </p>
+
+                        <p>
+                            <label for="nominal">Nominal (Rp):</label><br>
+                            <input type="number" id="nominal" name="nominal" min="1" placeholder="Contoh: 25000">
+                        </p>
+
+                        <p>
+                            <label for="keterangan">Keterangan:</label><br>
+                            <input type="text" id="keterangan" name="keterangan" placeholder="Contoh: Uang saku atau makan siang">
+                        </p>
+
+                        <p>
+                            <label for="kategori">Kategori:</label><br>
+                            <select id="kategori" name="kategori">
+                                <option value="Makanan">Makanan & Minuman</option>
+                                <option value="Transportasi">Transportasi</option>
+                                <option value="Kuliah">Kebutuhan Kuliah</option>
+                                <option value="Uang Saku">Uang Saku / Gaji</option>
+                                <option value="Lainnya">Lainnya</option>
+                            </select>
+                        </p>
+
+                        <p>
+                            <label for="tanggal">Tanggal:</label><br>
+                            <input type="date" id="tanggal" name="tanggal">
+                        </p>
+
+                        <p>
+                            <button type="submit" class="tombol-utama">Simpan Transaksi</button>
+                            <input type="button" value="Hapus Semua Data" class="tombol-hapus" onclick="hapusSemua()">
+                            <input type="reset" value="Reset Form" class="tombol-netral">
+                        </p>
+                    </form>
+                </section>
+            </div>
+
+            <div class="kolom-kanan">
+                <section id="bagian-ringkasan" class="kotak-panel">
+                    <h2>Ringkasan Saldo</h2>
+                    <table class="tabel-data">
+                        <tr>
+                            <th>Total Pemasukan</th>
+                            <th>Total Pengeluaran</th>
+                            <th>Saldo Bersih</th>
+                            <th>Status Keuangan</th>
+                        </tr>
+                        <tr>
+                            <td id="ringkas-masuk">Rp 0</td>
+                            <td id="ringkas-keluar">Rp 0</td>
+                            <td id="ringkas-saldo">Rp 0</td>
+                            <td id="tampil-status">Belum ada transaksi</td>
+                        </tr>
+                    </table>
+                </section>
+            </div>
+        </div>
+
+        <footer id="kaki-web">
+            <p>Projek Akhir Pemrograman Web Dasar - Bagas Saputra [227] </p>
+        </footer>
+    </div>
+
+    <script type="text/javascript" src="script.js"></script>
+</body>
+</html>
